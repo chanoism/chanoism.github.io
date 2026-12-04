@@ -409,7 +409,8 @@ const ALBUMS = [
    Vimeo:   vimeo.com/THIS_NUMBER           -> type: "vimeo"
    Or host a file yourself: type: "file", src: "videos/name.mp4"
    Leave id empty ("") to show a "coming soon" card.
-    { type: "youtube", id: "", title: "New work",      note: "Coming soon" }
+    { type: "youtube", id: "", title: "New work", note: "Coming soon" }
+     ^^ format
    --------------------------------------------------------- */
 const VIDEOS = [
   { type: "youtube", id: "a1xpZyDRGE8", title: "Chamo De La Selva", note: "Microshorts Challenge Finalist Film" },
