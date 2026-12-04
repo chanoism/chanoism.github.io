@@ -12,7 +12,7 @@ const SITE = {
   montageVideoSeconds: 6,
 
   bio: [
-    "I'm a street photographer, photojournalist and videographer based in West Palm Beach, Florida. I shoot the people, corners and moments that usually go unrecorded: the block, the crowd, the street when something is happening.",
+    "I'm a street photographer, photojournalist and videographer based in West Palm Beach, Florida. I shoot the people, corners and moments that usually go unnoticed",
     "Nothing is staged. Real places, real people. I'm available for editorial and correspondent assignments, event coverage and commissions."
   ],
 
@@ -24,8 +24,8 @@ const SITE = {
   location: "West Palm Beach, FL — available across South Florida and for travel.",
 
   contact: [
-    { label: "EMAIL",     url: "mailto:you@example.com",              text: "you@example.com" },
-    { label: "INSTAGRAM", url: "https://instagram.com/shots.by.silo", text: "@shots.by.silo" }
+    { label: "EMAIL",     url: "mailto:iamchanito@gmail.com",              text: "iamchanito@gmail.com" },
+    { label: "INSTAGRAM", url: "https://instagram.com/shots.by.silo", text: "@shots.by.chano" }
   ]
 };
 
