@@ -232,6 +232,7 @@
   $("#bio").innerHTML = SITE.bio.map((p) => `<p>${esc(p)}</p>`).join("");
   $("#exhibitions").innerHTML = SITE.exhibitions.map((x) => `<li>${esc(x)}</li>`).join("");
   $("#location").textContent = SITE.location;
+  $("#featured").innerHTML = (SITE.featured || []).map((x) => `<li>${esc(x)}</li>`).join("");
   $("#contact-links").innerHTML = SITE.contact
     .map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.label)}</span>${esc(c.text)} ↗</a>`)
     .join("");

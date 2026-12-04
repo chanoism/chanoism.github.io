@@ -20,6 +20,11 @@ const SITE = {
     "Microshorts Challenge — Subtropic Film Festival, Palm Beach County (2026)"
   ],
 
+  featured: [
+    "Al-Jazeera Plus / Instagram — (September 2026)",
+    "DemocracyNow! / Live Show — (September 2026)"
+  ],
+
   location: "West Palm Beach, FL — available across South Florida and for travel.",
 
   contact: [
@@ -408,5 +413,7 @@ const ALBUMS = [
    --------------------------------------------------------- */
 const VIDEOS = [
   { type: "type", src: "videos/Chamo De La Selva.mp4", title: "Chamo De La Selva", note: "Microshorts Challenge Finalist Film" },
-  { type: "youtube", id: "", title: "Showreel 2026 (coming soon)", note: "Photo + video highlights" },
+  { type: "vimeo", id: "1252598187", title: "PBC Commission", note: "Aired on AJ+, DemocracyNow!, September 2026" },
+  { type: "vimeo", id: "1252599540", title: "Noura Erakat Interview", note: "Aired on AJ+, DemocracyNow!, September 2026. Footage from the Palm Beach County Commission meeting in September of 2026. " },
+  { type: "youtube", id: "oeohRt3e4qw", title: "Oliver Larkin and Co", note: "Footage from the Palm Beach County Commission meeting in September of 2026. " },
 ];
