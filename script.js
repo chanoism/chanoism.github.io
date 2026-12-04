@@ -277,6 +277,9 @@
   $("#contact-links").innerHTML = SITE.contact
     .map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.label)}</span>${esc(c.text)} ↗</a>`)
     .join("");
+  const ig = SITE.contact.find((c) => /insta/i.test(c.label));
+  const fig = $("#footer-ig");
+  if (fig) { if (ig) { fig.href = ig.url; fig.textContent = `${ig.text} ↗`; } else fig.remove(); }
   $("#year").textContent = new Date().getFullYear();
 
   // ---------- Mobile menu ----------

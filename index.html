@@ -100,33 +100,39 @@
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <h2 class="big">LET'S WORK<span class="dot">■</span></h2>
-      <p class="contact-line">Assignments, photoshoots, projects, collaborations.</p>
-      <form class="contact-form" id="contact-form" novalidate>
-        <div class="cf-row">
-          <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100"></label>
-          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
-        </div>
-        <label>What's it about?
-          <select name="topic">
-            <option>General Inquiry</option>
-            <option>Media/Press Inquiry</option>
-            <option>Hire Me! (quote)</option>
-            <option>Assignment</option>
-            <option>Collaboration</option>
-            <option>Other</option>
-          </select>
-        </label>
-        <label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
-        <input type="checkbox" name="botcheck" class="cf-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit" class="cf-send"><span>Send it →</span></button>
-        <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
-      </form>
-      <div class="contact-links" id="contact-links"></div>
+      <p class="contact-line">Assignments, commissions, collaborations, prints.</p>
+      <div class="contact-grid">
+        <aside class="contact-side">
+          <p class="side-tag">Quicker replies on Instagram</p>
+          <div class="contact-links" id="contact-links"></div>
+        </aside>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="cf-row">
+            <label>Name<input name="name" type="text" autocomplete="name" required maxlength="100"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+          </div>
+          <label>What's it about?
+            <select name="topic">
+              <option>General Inquiry</option>
+              <option>Hire Me! (quote)</option>
+              <option>Assignment</option>
+              <option>Collaboration</option>
+              <option>Media/Press Inquiry</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="6" required maxlength="5000"></textarea></label>
+          <input type="checkbox" name="botcheck" class="cf-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="cf-send"><span>Send it →</span></button>
+          <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
     <span>© <span id="year"></span> CHANOISM</span>
+    <a class="footer-ig" id="footer-ig" href="#" target="_blank" rel="noopener"></a>
     <span>ALL IMAGES © THE ARTIST. DO NOT REUSE WITHOUT PERMISSION.</span>
   </footer>
 
