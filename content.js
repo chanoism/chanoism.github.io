@@ -22,7 +22,7 @@ const SITE = {
   // Group exhibition — Gallery name, City (Year)
 
   exhibitions: [
-    "coming soon"
+    "Coming Soon"
   ],
 
   location: "West Palm Beach, FL — available across South Florida and for travel.",
