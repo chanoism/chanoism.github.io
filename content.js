@@ -413,7 +413,7 @@ const ALBUMS = [
    --------------------------------------------------------- */
 const VIDEOS = [
   { type: "file", src: "videos/Chamo De La Selva.mp4", title: "Chamo De La Selva", note: "Microshorts Challenge Finalist Film" },
-  { type: "vimeo", id: "1252598187", title: "PBC Commission", note: "Aired on AJ+, DemocracyNow!, September 2026" },
-  { type: "vimeo", id: "1252599540", title: "Noura Erakat Interview", note: "Aired on AJ+, DemocracyNow!, September 2026. Footage from the Palm Beach County Commission meeting in September of 2026. " },
-  { type: "youtube", id: "oeohRt3e4qw", title: "Oliver Larkin and Co", note: "Footage from the Palm Beach County Commission meeting in September of 2026. " },
+  // { type: "vimeo", id: "1252598187", title: "PBC Commission", note: "Aired on AJ+, DemocracyNow!, September 2026" },
+  // { type: "vimeo", id: "1252599540", title: "Noura Erakat Interview", note: "Aired on AJ+, DemocracyNow!, September 2026. Footage from the Palm Beach County Commission meeting in September of 2026. " },
+  // { type: "youtube", id: "oeohRt3e4qw", title: "Oliver Larkin and Co", note: "Footage from the Palm Beach County Commission meeting in September of 2026. " },
 ];
