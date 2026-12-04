@@ -7,7 +7,7 @@ const SITE = {
   tagline: "Street photographer, photojournalist and videographer out of South Florida.",
 
   // Seconds each PHOTO stays on screen in the homepage montage
-  montagePhotoSeconds: 6,
+  montagePhotoSeconds: 4,
   // Max seconds each VIDEO clip plays before cutting to the next item
   montageVideoSeconds: 6,
 
