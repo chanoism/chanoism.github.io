@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHANOISM — Street, Photojournalism &amp; Video</title>
+  <meta name="description" content="CHANOISM — street photography, photojournalism and video from West Palm Beach, Florida.">
+  <meta property="og:title" content="CHANOISM">
+  <meta property="og:description" content="Street photography, photojournalism and video from West Palm Beach, FL.">
+  <meta property="og:image" content="images/street/street-06.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Archivo:wght@400;600&family=Sedgwick+Ave+Display&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo">CHANOISM<span class="dot">■</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">MENU</button>
+    <nav class="links">
+      <a href="#photo">Photo</a>
+      <a href="#film">Film</a>
+      <a href="#photojournalism">Photojournalism</a>
+      <a href="#video">Video</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="montage" id="montage" aria-hidden="true"></div>
+      <div class="montage-bar"><span id="montage-progress"></span></div>
+      <div class="montage-count" id="montage-count"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <p class="kicker">street / photojournalism / videographer</p>
+        <h1>CHANOISM</h1>
+        <p class="sub" id="hero-sub"></p>
+      </div>
+      <a href="#photo" class="scroll">↓ SEE THE WORK</a>
+    </section>
+
+    <!-- PHOTO -->
+    <section id="photo" class="section">
+      <div class="section-head">
+        <h2><span class="num">01</span> PHOTO</h2>
+        <p class="section-sub" id="photo-sub"></p>
+      </div>
+      <div class="masonry" id="gallery"></div>
+    </section>
+
+    <!-- FILM -->
+    <section id="film" class="section">
+      <div class="section-head">
+        <h2><span class="num">02</span> FILM</h2>
+        <p class="section-sub" id="film-sub"></p>
+      </div>
+      <div class="masonry" id="film-gallery"></div>
+    </section>
+
+    <!-- PHOTOJOURNALISM -->
+    <section id="photojournalism" class="section">
+      <div class="section-head">
+        <h2><span class="num">03</span> PHOTO&shy;JOURNALISM</h2>
+        <p class="section-sub" id="pj-sub"></p>
+      </div>
+      <div class="masonry" id="pj-gallery"></div>
+    </section>
+
+    <!-- VIDEO -->
+    <section id="video" class="section">
+      <div class="section-head">
+        <h2><span class="num">04</span> VIDEO</h2>
+      </div>
+      <div class="videos" id="videos"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="section-head">
+        <h2><span class="num">05</span> ABOUT</h2>
+      </div>
+      <div class="about-grid">
+        <div class="bio" id="bio"></div>
+        <div class="cv">
+          <h3>SHOWN</h3>
+          <ul id="exhibitions"></ul>
+          <h3>BASED IN</h3>
+          <p id="location"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2 class="big">LET'S WORK<span class="dot">■</span></h2>
+      <p class="contact-line">Assignments, commissions, collaborations, prints.</p>
+      <div class="contact-links" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> CHANOISM</span>
+    <span>ALL IMAGES © THE ARTIST. DO NOT REUSE WITHOUT PERMISSION.</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-prev" aria-label="Previous">←</button>
+    <figure>
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-next" aria-label="Next">→</button>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
