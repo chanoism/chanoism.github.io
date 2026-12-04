@@ -233,6 +233,47 @@
   $("#exhibitions").innerHTML = SITE.exhibitions.map((x) => `<li>${esc(x)}</li>`).join("");
   $("#location").textContent = SITE.location;
   $("#featured").innerHTML = (SITE.featured || []).map((x) => `<li>${esc(x)}</li>`).join("");
+  // ---------- Contact form (sends through Web3Forms) ----------
+  const form = $("#contact-form");
+  const status = $("#cf-status");
+  if (form) {
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(form));
+      status.className = "cf-status";
+      if (!d.name.trim() || !d.message.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email.trim())) {
+        status.textContent = "Add your name, a valid email and a message.";
+        status.classList.add("err"); return;
+      }
+      if (!SITE.formKey || SITE.formKey.includes("PASTE")) {
+        status.textContent = "The form isn't connected yet. Message me on Instagram for now.";
+        status.classList.add("err"); return;
+      }
+      const btn = form.querySelector(".cf-send");
+      btn.disabled = true; status.textContent = "Sending…";
+      try {
+        const r = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: SITE.formKey,
+            subject: `chanoism.com: ${d.topic} from ${d.name.trim()}`,
+            from_name: "chanoism.com",
+            name: d.name.trim(), email: d.email.trim(), topic: d.topic, message: d.message.trim(),
+            botcheck: d.botcheck ? true : ""
+          })
+        });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok && j.success !== false) {
+          form.reset(); status.textContent = "Sent. I'll get back to you soon."; status.classList.add("ok");
+        } else throw new Error(j.message || "Send failed");
+      } catch (err) {
+        status.textContent = "That didn't go through. Try again, or message me on Instagram.";
+        status.classList.add("err");
+      } finally { btn.disabled = false; }
+    });
+  }
+
   $("#contact-links").innerHTML = SITE.contact
     .map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener"><span>${esc(c.label)}</span>${esc(c.text)} ↗</a>`)
     .join("");

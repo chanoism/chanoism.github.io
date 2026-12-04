@@ -220,3 +220,28 @@ img.slide.active { animation: kenburns 7s ease-out forwards; }
 body.focus .hero, body.focus #video, body.focus #about, body.focus #contact,
 body.focus main > section.section:not(.is-focus) { display: none; }
 body.focus main > section.is-focus { border-top: 0; }
+
+/* ---------- CONTACT FORM ---------- */
+.contact-form { display: grid; gap: 16px; max-width: 760px; margin: 0 0 44px; font-family: var(--text); }
+.cf-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.contact-form label { display: grid; gap: 6px; font: 600 12px var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.contact-form input, .contact-form select, .contact-form textarea {
+  width: 100%; background: #0f0f0f; color: var(--fg); border: 2px solid #2a2a2a; border-radius: 0;
+  font: 16px var(--text); padding: 12px 14px; min-height: 48px; letter-spacing: 0; text-transform: none;
+}
+.contact-form textarea { resize: vertical; min-height: 150px; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: var(--red); }
+.cf-trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.cf-send {
+  justify-self: start; position: relative; z-index: 0; background: none; border: 0; cursor: pointer;
+  padding: 14px 34px 16px; font: 400 clamp(24px, 3vw, 34px) var(--tag); color: #000; transform: rotate(-2deg); transition: transform .2s;
+}
+.cf-send::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--red);
+  clip-path: polygon(2% 14%, 9% 4%, 30% 9%, 52% 2%, 74% 8%, 97% 0%, 100% 38%, 96% 62%, 99% 92%, 78% 96%, 55% 91%, 31% 100%, 8% 93%, 0% 74%, 3% 46%);
+}
+.cf-send:hover, .cf-send:focus-visible { transform: rotate(0) scale(1.05); outline: none; }
+.cf-send:disabled { opacity: .6; cursor: wait; }
+.cf-status { min-height: 1.4em; font-size: 15px; }
+.cf-status.ok { color: #7dff9a; }
+.cf-status.err { color: var(--red); }

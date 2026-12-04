@@ -27,8 +27,10 @@ const SITE = {
 
   location: "West Palm Beach, FL — available across South Florida and for travel.",
 
+  // Contact form key from web3forms.com (safe to be public; it can only send to your inbox)
+  formKey: "98b785e3-93d2-412b-9610-2e7042c29865",
+
   contact: [
-    { label: "EMAIL",     url: "mailto:iamchanito@gmail.com",              text: "iamchanito@gmail.com" },
     { label: "INSTAGRAM", url: "https://instagram.com/shots.by.chano", text: "@shots.by.chano" }
   ]
 };
@@ -409,8 +411,7 @@ const ALBUMS = [
    Vimeo:   vimeo.com/THIS_NUMBER           -> type: "vimeo"
    Or host a file yourself: type: "file", src: "videos/name.mp4"
    Leave id empty ("") to show a "coming soon" card.
-    { type: "youtube", id: "", title: "New work", note: "Coming soon" }
-     ^^ format
+    { type: "youtube", id: "", title: "New work",      note: "Coming soon" }
    --------------------------------------------------------- */
 const VIDEOS = [
   { type: "youtube", id: "a1xpZyDRGE8", title: "Chamo De La Selva", note: "Microshorts Challenge Finalist Film" },
