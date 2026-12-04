@@ -40,11 +40,11 @@ const SITE = {
    ideally under 5 MB each. Put them in the /videos folder.
    --------------------------------------------------------- */
 const MONTAGE = [
+  { type: "photo", src: "images/photos/photo-46.jpg" },
   { type: "photo", src: "images/film/film-46.jpg" },
   { type: "photo", src: "images/photos/photo-25.jpg" },
   { type: "photo", src: "images/photos/photo-59.jpg" },
   { type: "photo", src: "images/montage/m-04.jpg" },
-  { type: "photo", src: "images/photos/photo-46.jpg" },
   { type: "photo", src: "images/montage/m-06.jpg" }
   // add clips like: { type: "video", src: "videos/clip-01.mp4" },
 ];
