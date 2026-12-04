@@ -16,9 +16,13 @@ const SITE = {
     "Nothing is staged. Real places, real people. I'm available for editorial and correspondent assignments, event coverage and commissions."
   ],
 
+
+
+  // for exhibitions, make sure to put them as text in this format :
+  // Group exhibition — Gallery name, City (Year)
+
   exhibitions: [
-    "Group exhibition — Gallery name, City (Year)",
-    "Group exhibition — Gallery name, City (Year)"
+    "coming soon"
   ],
 
   location: "West Palm Beach, FL — available across South Florida and for travel.",
@@ -407,6 +411,5 @@ const ALBUMS = [
    Leave id empty ("") to show a "coming soon" card.
    --------------------------------------------------------- */
 const VIDEOS = [
-  { type: "youtube", id: "", title: "Showreel 2026", note: "Photo + video highlights" },
-  { type: "youtube", id: "", title: "New work",      note: "Coming soon" }
+  { type: "youtube", id: "", title: "Showreel 2026 (coming soon)", note: "Photo + video highlights" },
 ];
