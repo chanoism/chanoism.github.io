@@ -27,7 +27,7 @@ const SITE = {
 
   location: "West Palm Beach, FL — available across South Florida and for travel.",
 
-  // Contact form key from web3forms.com (safe to be public; it can only send to your inbox)
+
   formKey: "98b785e3-93d2-412b-9610-2e7042c29865",
 
   contact: [
