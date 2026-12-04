@@ -7,29 +7,24 @@ const SITE = {
   tagline: "Street photographer, photojournalist and videographer out of South Florida.",
 
   // Seconds each PHOTO stays on screen in the homepage montage
-  montagePhotoSeconds: 4,
+  montagePhotoSeconds: 6,
   // Max seconds each VIDEO clip plays before cutting to the next item
   montageVideoSeconds: 6,
 
   bio: [
-    "I'm a street photographer, photojournalist and videographer based in West Palm Beach, Florida. I shoot the people, corners and moments that usually go unnoticed",
-    "Nothing is staged. Real places, real people. I'm available for editorial and correspondent assignments, event coverage and commissions."
+    "I am Chanoism. Hailing originally from the Bay Area in the Mission District, San Francisco, California I am a South Florida based photographer, videographer, freelance photojournalist, music producer and multi-disciplinary artist with my hands in everything but not a master of all. Yet. Let's work together!"
   ],
 
-
-
-  // for exhibitions, make sure to put them as text in this format :
-  // Group exhibition — Gallery name, City (Year)
-
   exhibitions: [
-    "Coming Soon"
+    "Movers and Shakers: The Art of Cultural Workers — Hatch 1121, Lake Worth Beach (2024)",
+    "Microshorts Challenge — Subtropic Film Festival, Palm Beach County (2026)"
   ],
 
   location: "West Palm Beach, FL — available across South Florida and for travel.",
 
   contact: [
     { label: "EMAIL",     url: "mailto:iamchanito@gmail.com",              text: "iamchanito@gmail.com" },
-    { label: "INSTAGRAM", url: "https://instagram.com/shots.by.silo", text: "@shots.by.chano" }
+    { label: "INSTAGRAM", url: "https://instagram.com/shots.by.chano", text: "@shots.by.chano" }
   ]
 };
 
@@ -40,11 +35,11 @@ const SITE = {
    ideally under 5 MB each. Put them in the /videos folder.
    --------------------------------------------------------- */
 const MONTAGE = [
-  { type: "photo", src: "images/montage/m-01.jpg" },
-  { type: "photo", src: "images/montage/m-02.jpg" },
-  { type: "photo", src: "images/montage/m-03.jpg" },
+  { type: "photo", src: "images/film/film-46.jpg" },
+  { type: "photo", src: "images/photos/photo-25.jpg" },
+  { type: "photo", src: "images/photos/photo-59.jpg" },
   { type: "photo", src: "images/montage/m-04.jpg" },
-  { type: "photo", src: "images/montage/m-05.jpg" },
+  { type: "photo", src: "images/photos/photo-46.jpg" },
   { type: "photo", src: "images/montage/m-06.jpg" }
   // add clips like: { type: "video", src: "videos/clip-01.mp4" },
 ];
@@ -409,7 +404,9 @@ const ALBUMS = [
    Vimeo:   vimeo.com/THIS_NUMBER           -> type: "vimeo"
    Or host a file yourself: type: "file", src: "videos/name.mp4"
    Leave id empty ("") to show a "coming soon" card.
+    { type: "youtube", id: "", title: "New work",      note: "Coming soon" }
    --------------------------------------------------------- */
 const VIDEOS = [
+  { type: "type", src: "videos/Chamo De La Selva.mp4", title: "Chamo De La Selva", note: "Microshorts Challenge Finalist Film" },
   { type: "youtube", id: "", title: "Showreel 2026 (coming soon)", note: "Photo + video highlights" },
 ];
