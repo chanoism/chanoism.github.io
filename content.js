@@ -4,7 +4,7 @@
    ========================================================= */
 
 const SITE = {
-  tagline: "Street photographer, photojournalist and videographer out of South Florida.",
+  tagline: "South Florida multidisciplinary creative putting people first.  Available for work.",
 
   // Seconds each PHOTO stays on screen in the homepage montage
   montagePhotoSeconds: 4,
