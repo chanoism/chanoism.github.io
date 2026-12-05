@@ -194,7 +194,10 @@ const ALBUMS = [
       { src: "images/photos/photo-25.jpg", caption: "Día de los Muertos, Nov 2026" },
       { src: "images/photos/photo-118.jpg", caption: "Día de los Muertos, 2024" },
       { src: "images/photos/photo-119.jpg", caption: "Día de los Muertos, 2024" },
-      { src: "images/photos/photo-147.jpg", caption: "Día de los Muertos, November 2026" }
+      { src: "images/photos/photo-147.jpg", caption: "Día de los Muertos, November 2026" },
+      { src: "images/photos/photo-150.jpg", caption: "Día de los Muertos, November 2026" },
+      { src: "images/photos/photo-151.jpg", caption: "Día de los Muertos, November 2026" },
+      { src: "images/photos/photo-153.jpg", caption: "Día de los Muertos, November 2024" }
     ]
   },
   {
@@ -399,7 +402,8 @@ const ALBUMS = [
       { src: "images/film/film-51.jpg", caption: "Cinestill, 2024" },
       { src: "images/film/film-52.jpg", caption: "Cinestill, 2024" },
       { src: "images/photos/photo-26.jpg", caption: "Cinestill, 2026" },
-      { src: "images/photos/photo-27.jpg", caption: "Cinestill, 2026" }
+      { src: "images/photos/photo-27.jpg", caption: "Cinestill, 2026" },
+      { src: "images/film/film-62.jpg", caption: "Cinestill, No. 1 Thugga, 2024" }
     ]
   },
   {
