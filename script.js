@@ -6,6 +6,19 @@
 
   // ---------- Hero montage ----------
   $("#hero-sub").textContent = SITE.tagline;
+
+  // ---------- Archive note under the hero ----------
+  // Change the wording by adding  archiveNote: "..."  to SITE in content.js ("" hides it).
+  const note = SITE.archiveNote !== undefined ? SITE.archiveNote
+    : "This site is a working archive of my photo and video work. The previews in each section are the highlights. Hit See all to digggg brah.";
+  const hero = document.querySelector(".hero");
+  if (note && hero) {
+    const band = document.createElement("div");
+    band.className = "archive-note";
+    band.innerHTML = `<span class="archive-tag">The archive</span><p></p>`;
+    band.querySelector("p").textContent = note;
+    hero.after(band);
+  }
   const montage = $("#montage");
   const bar = $("#montage-progress");
   const count = $("#montage-count");

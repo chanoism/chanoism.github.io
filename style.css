@@ -283,3 +283,9 @@ body.focus main > section.is-focus { border-top: 0; }
 .folder-tags button:nth-child(even) { transform: rotate(1deg); }
 .folder-tags button:hover, .folder-tags button:focus-visible { background: var(--red); color: #000; }
 .folder-tags button.on { background: var(--red); color: #000; }
+
+/* archive note under the hero */
+.archive-note { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 26px 4vw; border-top: 2px solid var(--line); }
+.archive-note p { margin: 0; max-width: 720px; font-family: var(--text); font-size: 17px; line-height: 1.5; color: #cfcfcf; }
+.archive-tag { flex: none; background: var(--red); color: #000; font-family: var(--tag); font-size: 20px; line-height: 1.2; padding: 3px 12px; transform: rotate(-2deg); }
+body.focus .archive-note { display: none; }

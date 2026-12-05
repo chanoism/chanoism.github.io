@@ -74,10 +74,8 @@ const ALBUMS = [
       { src: "images/photos/photo-30.jpg", caption: "2025" },
       { src: "images/photos/photo-31.jpg", caption: "2025" },
       { src: "images/photos/photo-32.jpg", caption: "2025" },
-      { src: "images/photos/photo-61.jpg", caption: "2024" },
       { src: "images/photos/photo-115.jpg", caption: "2024" },
-      { src: "images/photos/photo-116.jpg", caption: "2024" },
-      { src: "images/photos/photo-117.jpg", caption: "2024" }
+      { src: "images/photos/photo-116.jpg", caption: "2024" }
     ]
   },
   {
@@ -92,15 +90,11 @@ const ALBUMS = [
       { src: "images/photojournalism/nk-03.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-04.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-05.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-06.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-07.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-08.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-09.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-10.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-11.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-12.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-14.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-15.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-16.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-17.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-18.jpg", caption: "No Kings Protest, June 2025" },
@@ -113,19 +107,13 @@ const ALBUMS = [
       { src: "images/photojournalism/nk-27.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-28.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-29.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-30.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-31.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-32.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-33.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-34.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-36.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-37.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-39.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-40.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-41.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-42.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-45.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-46.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-48.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-49.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-50.jpg", caption: "No Kings Protest, June 2025" },
@@ -136,8 +124,6 @@ const ALBUMS = [
       { src: "images/photojournalism/nk-56.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-60.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-61.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-62.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-63.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-64.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-65.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-68.jpg", caption: "No Kings Protest, June 2025" },
@@ -146,7 +132,6 @@ const ALBUMS = [
       { src: "images/photojournalism/nk-73.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-74.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-75.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-76.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-77.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-78.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-79.jpg", caption: "No Kings Protest, June 2025" },
@@ -158,7 +143,8 @@ const ALBUMS = [
       { src: "images/photojournalism/nk-85.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-86.jpg", caption: "No Kings Protest, June 2025" },
       { src: "images/photojournalism/nk-87.jpg", caption: "No Kings Protest, June 2025" },
-      { src: "images/photojournalism/nk-88.jpg", caption: "No Kings Protest, June 2025" }
+      { src: "images/photojournalism/nk-88.jpg", caption: "No Kings Protest, June 2025" },
+      { src: "images/photojournalism/pj-08.jpg", caption: "No Kings, June 2025" }
     ]
   },
   {
@@ -173,8 +159,6 @@ const ALBUMS = [
       { src: "images/photos/photo-03.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-04.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-05.jpg", caption: "New York, 2025" },
-      { src: "images/photos/photo-06.jpg", caption: "New York, 2025" },
-      { src: "images/photos/photo-07.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-08.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-09.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-10.jpg", caption: "New York, 2025" },
@@ -182,7 +166,28 @@ const ALBUMS = [
       { src: "images/photos/photo-12.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-13.jpg", caption: "New York, 2025" },
       { src: "images/photos/photo-14.jpg", caption: "New York, 2025" },
-      { src: "images/photos/photo-15.jpg", caption: "New York, 2025" }
+      { src: "images/photos/photo-15.jpg", caption: "New York, 2025" },
+      { src: "images/photos/photo-120.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-121.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-122.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-123.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-124.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-125.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-126.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-127.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-128.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-129.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-130.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-131.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-132.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-133.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-134.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-135.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-136.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-137.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-138.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-139.jpg", caption: "NYC 2025, October 2025" },
+      { src: "images/photos/photo-140.jpg", caption: "NYC 2025, October 2025" }
     ]
   },
   {
@@ -203,7 +208,8 @@ const ALBUMS = [
       { src: "images/photos/photo-24.jpg", caption: "Día de los Muertos, Nov 2026" },
       { src: "images/photos/photo-25.jpg", caption: "Día de los Muertos, Nov 2026" },
       { src: "images/photos/photo-118.jpg", caption: "Día de los Muertos, 2024" },
-      { src: "images/photos/photo-119.jpg", caption: "Día de los Muertos, 2024" }
+      { src: "images/photos/photo-119.jpg", caption: "Día de los Muertos, 2024" },
+      { src: "images/photos/photo-147.jpg", caption: "November 2026" }
     ]
   },
   {
@@ -311,7 +317,6 @@ const ALBUMS = [
       { src: "images/photos/pride-01.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-02.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-03.jpg", caption: "Orlando Pride, Oct 2025" },
-      { src: "images/photos/pride-04.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-05.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-06.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-07.jpg", caption: "Orlando Pride, Oct 2025" },
@@ -361,7 +366,13 @@ const ALBUMS = [
       { src: "images/photos/pride-51.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-52.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-53.jpg", caption: "Orlando Pride, Oct 2025" },
-      { src: "images/photos/pride-54.jpg", caption: "Orlando Pride, Oct 2025" }
+      { src: "images/photos/pride-54.jpg", caption: "Orlando Pride, Oct 2025" },
+      { src: "images/photos/photo-141.jpg" },
+      { src: "images/photos/photo-142.jpg" },
+      { src: "images/photos/photo-143.jpg" },
+      { src: "images/photos/photo-144.jpg" },
+      { src: "images/photos/photo-145.jpg" },
+      { src: "images/photos/photo-146.jpg" }
     ]
   },
   {
@@ -370,11 +381,9 @@ const ALBUMS = [
     title: "Cinestill",
     place: "",
     year: "",
-    cover: "images/film/film-10.jpg",
+    cover: "images/film/film-11.jpg",
     photos: [
-      { src: "images/film/film-10.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-11.jpg", caption: "Cinestill, 2023" },
-      { src: "images/film/film-12.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-13.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-14.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-15.jpg", caption: "Cinestill, 2023" },
@@ -405,15 +414,7 @@ const ALBUMS = [
       { src: "images/film/film-51.jpg", caption: "Cinestill, 2024" },
       { src: "images/film/film-52.jpg", caption: "Cinestill, 2024" },
       { src: "images/photos/photo-26.jpg", caption: "2026" },
-      { src: "images/photos/photo-27.jpg", caption: "2026" },
-      { src: "images/photojournalism/pj-01.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-02.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-03.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-04.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-05.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-06.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/photojournalism/pj-07.jpg", caption: "Lake Worth Raid, September 2026" },
-      { src: "images/film/film-07.jpg", caption: "Cinestill, 2024" }
+      { src: "images/photos/photo-27.jpg", caption: "2026" }
     ]
   },
   {
@@ -454,6 +455,26 @@ const ALBUMS = [
       { src: "images/film/film-59.jpg", caption: "Kodak B&W, 2024" },
       { src: "images/film/film-60.jpg", caption: "Kodak B&W, 2024" },
       { src: "images/film/film-61.jpg", caption: "Kodak B&W, 2024" }
+    ]
+  },
+  {
+    id: "lake-worth-raid",
+    section: "photojournalism",
+    title: "Lake Worth Raid",
+    place: "",
+    year: "",
+    cover: "images/photojournalism/pj-09.jpg",
+    photos: [
+      { src: "images/photojournalism/pj-09.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-10.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-11.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-01.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-02.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-03.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-04.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-06.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-05.jpg", caption: "Lake Worth Raid, September 2026" },
+      { src: "images/photojournalism/pj-07.jpg", caption: "Lake Worth Raid, September 2026" }
     ]
   }
 ];
