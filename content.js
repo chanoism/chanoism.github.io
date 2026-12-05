@@ -64,21 +64,6 @@ const MONTAGE = [
    --------------------------------------------------------- */
 const ALBUMS = [
   {
-    id: "photos",
-    title: "Photos",
-    place: "",
-    year: "2025–2026",
-    cover: "images/photos/photo-29.jpg",
-    photos: [
-      { src: "images/photos/photo-29.jpg", caption: "2025" },
-      { src: "images/photos/photo-30.jpg", caption: "2025" },
-      { src: "images/photos/photo-31.jpg", caption: "2025" },
-      { src: "images/photos/photo-32.jpg", caption: "2025" },
-      { src: "images/photos/photo-115.jpg", caption: "2024" },
-      { src: "images/photos/photo-116.jpg", caption: "2024" }
-    ]
-  },
-  {
     id: "no-kings",
     section: "photojournalism",
     title: "No Kings",
@@ -209,7 +194,7 @@ const ALBUMS = [
       { src: "images/photos/photo-25.jpg", caption: "Día de los Muertos, Nov 2026" },
       { src: "images/photos/photo-118.jpg", caption: "Día de los Muertos, 2024" },
       { src: "images/photos/photo-119.jpg", caption: "Día de los Muertos, 2024" },
-      { src: "images/photos/photo-147.jpg", caption: "November 2026" }
+      { src: "images/photos/photo-147.jpg", caption: "Día de los Muertos, November 2026" }
     ]
   },
   {
@@ -367,12 +352,12 @@ const ALBUMS = [
       { src: "images/photos/pride-52.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-53.jpg", caption: "Orlando Pride, Oct 2025" },
       { src: "images/photos/pride-54.jpg", caption: "Orlando Pride, Oct 2025" },
-      { src: "images/photos/photo-141.jpg" },
-      { src: "images/photos/photo-142.jpg" },
-      { src: "images/photos/photo-143.jpg" },
-      { src: "images/photos/photo-144.jpg" },
-      { src: "images/photos/photo-145.jpg" },
-      { src: "images/photos/photo-146.jpg" }
+      { src: "images/photos/photo-141.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" },
+      { src: "images/photos/photo-142.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" },
+      { src: "images/photos/photo-143.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" },
+      { src: "images/photos/photo-144.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" },
+      { src: "images/photos/photo-145.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" },
+      { src: "images/photos/photo-146.jpg", caption: "Kodak, Jonathan Garcia, Oct 2025" }
     ]
   },
   {
@@ -413,8 +398,8 @@ const ALBUMS = [
       { src: "images/film/film-50.jpg", caption: "Cinestill, 2024" },
       { src: "images/film/film-51.jpg", caption: "Cinestill, 2024" },
       { src: "images/film/film-52.jpg", caption: "Cinestill, 2024" },
-      { src: "images/photos/photo-26.jpg", caption: "2026" },
-      { src: "images/photos/photo-27.jpg", caption: "2026" }
+      { src: "images/photos/photo-26.jpg", caption: "Cinestill, 2026" },
+      { src: "images/photos/photo-27.jpg", caption: "Cinestill, 2026" }
     ]
   },
   {
@@ -428,9 +413,9 @@ const ALBUMS = [
       { src: "images/film/film-01.jpg", caption: "Portra, 2024" },
       { src: "images/film/film-02.jpg", caption: "Portra, 2024" },
       { src: "images/film/film-38.jpg", caption: "Portra, 2024" },
-      { src: "images/film/film-39.jpg", caption: "Portra, 2024" },
-      { src: "images/film/film-40.jpg", caption: "Portra, 2024" },
-      { src: "images/film/film-41.jpg", caption: "Portra, 2024" },
+      { src: "images/film/film-39.jpg", caption: "Portra, Santi, 2024" },
+      { src: "images/film/film-40.jpg", caption: "Portra, Santi, 2024" },
+      { src: "images/film/film-41.jpg", caption: "Portra, Santi, 2024" },
       { src: "images/film/film-42.jpg", caption: "Portra, 2024" },
       { src: "images/film/film-43.jpg", caption: "Portra, 2024" },
       { src: "images/film/film-44.jpg", caption: "Portra, 2024" },
@@ -446,15 +431,15 @@ const ALBUMS = [
     year: "",
     cover: "images/film/film-53.jpg",
     photos: [
-      { src: "images/film/film-53.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-54.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-55.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-56.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-57.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-58.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-59.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-60.jpg", caption: "Kodak B&W, 2024" },
-      { src: "images/film/film-61.jpg", caption: "Kodak B&W, 2024" }
+      { src: "images/film/film-53.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-54.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-55.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-56.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-57.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-58.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-59.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-60.jpg", caption: "Kodak, Jonathan Garcia, 2024" },
+      { src: "images/film/film-61.jpg", caption: "Kodak, Jonathan Garcia, 2024" }
     ]
   },
   {
@@ -475,6 +460,21 @@ const ALBUMS = [
       { src: "images/photojournalism/pj-06.jpg", caption: "Lake Worth Raid, September 2026" },
       { src: "images/photojournalism/pj-05.jpg", caption: "Lake Worth Raid, September 2026" },
       { src: "images/photojournalism/pj-07.jpg", caption: "Lake Worth Raid, September 2026" }
+    ]
+  },
+  {
+    id: "misc",
+    title: "Misc.",
+    place: "",
+    year: "",
+    cover: "images/photos/photo-29.jpg",
+    photos: [
+      { src: "images/photos/photo-29.jpg", caption: "2025" },
+      { src: "images/photos/photo-30.jpg", caption: "2025" },
+      { src: "images/photos/photo-31.jpg", caption: "2025" },
+      { src: "images/photos/photo-32.jpg", caption: "2025" },
+      { src: "images/photos/photo-115.jpg", caption: "2024" },
+      { src: "images/photos/photo-116.jpg", caption: "2024" }
     ]
   }
 ];
