@@ -494,3 +494,43 @@ const VIDEOS = [
   { type: "youtube", id: "N4aLidiRlo4", title: "Noura Erakat Interview", note: "Aired on AJ+, DemocracyNow!, September 2026. Footage from the Palm Beach County Commission meeting in September of 2026. " },
   { type: "youtube", id: "vZYZwWNfK2g", title: "Oliver Larkin and Co", note: "Footage from the Palm Beach County Commission meeting in September of 2026. " },
 ];
+
+
+/* ---------------------------------------------------------
+   HIGHLIGHTS
+   The photos shown in each section's preview on the homepage,
+   in this order (phones show the first 4). Anything not listed
+   here fills in after these.
+   --------------------------------------------------------- */
+const HIGHLIGHTS = {
+  photo: [
+    "images/photos/photo-29.jpg",
+    "images/photos/photo-46.jpg",
+    "images/photos/photo-22.jpg",
+    "images/photos/photo-134.jpg",
+    "images/photos/photo-114.jpg",
+    "images/photos/photo-69.jpg",
+    "images/photos/photo-122.jpg",
+    "images/photos/photo-119.jpg"
+  ],
+  film: [
+    "images/film/film-46.jpg",
+    "images/film/film-51.jpg",
+    "images/film/film-40.jpg",
+    "images/film/film-58.jpg",
+    "images/photos/photo-26.jpg",
+    "images/film/film-21.jpg",
+    "images/film/film-48.jpg",
+    "images/film/film-43.jpg"
+  ],
+  photojournalism: [
+    "images/photojournalism/pj-10.jpg",
+    "images/photojournalism/nk-81.jpg",
+    "images/photojournalism/pj-08.jpg",
+    "images/photojournalism/nk-23.jpg",
+    "images/photojournalism/nk-18.jpg",
+    "images/photojournalism/nk-73.jpg",
+    "images/photojournalism/nk-78.jpg",
+    "images/photojournalism/nk-03.jpg"
+  ]
+};
