@@ -102,7 +102,11 @@
 
   function renderSection(sec, full) {
     const el = $(sec.grid);
-    const list = full ? sec.photos : sec.photos.slice(0, previewCount());
+    const list = full ? sec.list() : sec.photos.slice(0, previewCount());
+    if (sec.tags) {
+      sec.tags.hidden = !full;
+      sec.tags.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.id === (sec.filter || "")));
+    }
     el.innerHTML = list.map(tileHTML).join("");
     el.classList.toggle("is-preview", !full);
     el.querySelectorAll(".tile").forEach((t) => { if (io) io.observe(t); else t.classList.add("in"); });
@@ -113,11 +117,32 @@
 
   SECTIONS.forEach((sec) => {
     sec.photos = sec.albums.flatMap((al) =>
-      al.photos.map((p) => ({ ...p, caption: p.caption || [al.title !== "Photos" && al.title !== "Film" ? al.title : "", al.place, al.year].filter(Boolean).join(", ") })));
+      al.photos.map((p) => ({ ...p, folder: al.id, caption: p.caption || [al.title !== "Photos" && al.title !== "Film" ? al.title : "", al.place, al.year].filter(Boolean).join(", ") })));
     const el = $(sec.grid);
     const section = el.closest("section");
     sec.section = section;
     $(sec.sub).textContent = `${sec.photos.length} photos`;
+
+    // Folder tags (only when a section has more than one folder)
+    sec.filter = null;
+    sec.list = () => {
+      const al = sec.filter && sec.albums.find((a) => a.id === sec.filter);
+      return al ? sec.photos.filter((p) => p.folder === al.id) : sec.photos;
+    };
+    const folders = sec.albums.filter((a) => a.photos.length);
+    if (folders.length > 1) {
+      sec.tags = document.createElement("div");
+      sec.tags.className = "folder-tags";
+      sec.tags.hidden = true;
+      sec.tags.innerHTML = `<button type="button" data-id="">All</button>` +
+        folders.map((a) => `<button type="button" data-id="${esc(a.id)}">${esc(a.title || a.year || a.id)}</button>`).join("");
+      sec.tags.addEventListener("click", (e) => {
+        const b = e.target.closest("button"); if (!b) return;
+        sec.filter = b.dataset.id || null;
+        renderSection(sec, true);
+      });
+      el.before(sec.tags);
+    }
 
     // "See all" tag under the preview
     sec.more = document.createElement("a");
@@ -142,14 +167,14 @@
       const t = e.target.closest(".tile");
       if (!t || document.body.classList.contains("reviewing")) return;
       if (el.classList.contains("is-preview")) { location.hash = `view-${sec.key}`; return; }
-      visible = sec.photos; open(+t.dataset.i);
+      visible = sec.list(); open(+t.dataset.i);
     });
     el.addEventListener("keydown", (e) => {
       const t = e.target.closest(".tile");
       if (!t || !(e.key === "Enter" || e.key === " ")) return;
       e.preventDefault();
       if (el.classList.contains("is-preview")) location.hash = `view-${sec.key}`;
-      else { visible = sec.photos; open(+t.dataset.i); }
+      else { visible = sec.list(); open(+t.dataset.i); }
     });
     renderSection(sec, false);
   });
@@ -166,6 +191,7 @@
       renderSection(sec, true);
       window.scrollTo(0, 0);
     } else if (focused) {
+      focused.filter = null;
       renderSection(focused, false);
       focused = null;
       document.body.classList.remove("focus");

@@ -272,3 +272,14 @@ body.focus main > section.is-focus { border-top: 0; }
   .contact-grid { grid-template-columns: 1fr; }
   .contact-side { order: 0; position: static; }
 }
+
+/* folder tags in a section's full view */
+.folder-tags { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 0 0 22px; }
+.folder-tags[hidden] { display: none; }
+.folder-tags button {
+  font-family: var(--tag); font-size: 18px; line-height: 1.2; padding: 3px 12px; cursor: pointer;
+  background: none; color: var(--red); border: 2px solid var(--red); transform: rotate(-1.5deg);
+}
+.folder-tags button:nth-child(even) { transform: rotate(1deg); }
+.folder-tags button:hover, .folder-tags button:focus-visible { background: var(--red); color: #000; }
+.folder-tags button.on { background: var(--red); color: #000; }
