@@ -379,7 +379,6 @@ const ALBUMS = [
       { src: "images/film/film-17.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-18.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-19.jpg", caption: "Cinestill, 2023" },
-      { src: "images/film/film-20.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-21.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-23.jpg", caption: "Cinestill, 2023" },
       { src: "images/film/film-24.jpg", caption: "Cinestill, 2023" },
