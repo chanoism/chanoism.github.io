@@ -113,9 +113,17 @@
       </figure>`;
   }
 
+  // Preview = the picks in HIGHLIGHTS (content.js) first, then the rest in order
+  function previewList(sec) {
+    const picks = (typeof HIGHLIGHTS !== "undefined" && HIGHLIGHTS[sec.key]) || [];
+    const chosen = picks.map((src) => sec.photos.find((p) => p.src === src)).filter(Boolean);
+    const rest = sec.photos.filter((p) => !chosen.includes(p));
+    return [...chosen, ...rest].slice(0, previewCount());
+  }
+
   function renderSection(sec, full) {
     const el = $(sec.grid);
-    const list = full ? sec.list() : sec.photos.slice(0, previewCount());
+    const list = full ? sec.list() : previewList(sec);
     if (sec.tags) {
       sec.tags.hidden = !full;
       sec.tags.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.id === (sec.filter || "")));
