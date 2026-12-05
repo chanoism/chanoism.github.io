@@ -17,6 +17,7 @@ const SITE = {
 
   exhibitions: [
     "Movers and Shakers: The Art of Cultural Workers — Hatch 1121, Lake Worth Beach (2024)",
+    "Aquarium 2024 - Gallerium & The Book of Arts Exhibitions (2024)",
     "Microshorts Challenge — Subtropic Film Festival, Palm Beach County (2026)"
   ],
 
